@@ -40,9 +40,21 @@ shutil.copytree(
         "installation.yaml",
         "user.yaml",
         "*.log",
-        "build_temp"
+        "build_temp",
+        "cn_dicts",
+        "tools",
     )
 )
+
+# Reset pinned_candidates.txt in staging to a clean template (do not ship personal pins)
+with open(os.path.join(user_dst, "pinned_candidates.txt"), "w", encoding="utf-8") as f:
+    f.write("# 快捷键置顶候选词列表 (Ctrl+↑ 置顶, Ctrl+↓ 取消置顶)\n")
+    f.write("# 格式：编码<Tab>字词（支持手动编辑，编辑后重新部署即可生效）\n")
+
+# Verify grammar model is present in staging
+gram_staged = os.path.join(user_dst, "wanxiang-lts-zh-hans.gram")
+assert os.path.exists(gram_staged), f"Grammar model not found at {gram_staged}"
+print(f"Verified grammar model staged: {gram_staged} ({os.path.getsize(gram_staged):,} bytes)")
 
 # 3. Create Inno Setup script
 iss_path = os.path.join(STAGING_DIR, "setup.iss")
@@ -50,7 +62,7 @@ iss_content = r''' ; Inno Setup Script for Rime Weasel Custom Package
 ; Generated for rennianqing/rime-weasel-config
 
 #define MyAppName "小狼毫输入法"
-#define MyAppVersion "1.2.1"
+#define MyAppVersion "1.3.0"
 #define MyAppPublisher "rennianqing"
 #define MyAppURL "https://github.com/rennianqing/rime-weasel-config"
 #define MyAppExeName "WeaselServer.exe"
@@ -67,8 +79,8 @@ DefaultDirName=D:\Program Files\Rime
 DefaultGroupName={#MyAppName}
 AllowNoIcons=yes
 OutputDir=D:\Program Files\Rime\dist
-OutputBaseFilename=Weasel-Setup-v1.2.1-Enhanced
-Compression=lzma2/ultra64
+OutputBaseFilename=Weasel-Setup-v1.3.0-Enhanced
+Compression=lzma2/normal
 SolidCompression=yes
 PrivilegesRequired=admin
 ArchitecturesInstallIn64BitMode=x64
@@ -154,7 +166,7 @@ print("Compiling installer with Inno Setup...")
 res = subprocess.run([iscc_exe, "/Qp", iss_path], check=True)
 print("Build finished! Returncode:", res.returncode)
 
-output_exe = os.path.join(DIST_DIR, "Weasel-Setup-v1.2.1-Enhanced.exe")
+output_exe = os.path.join(DIST_DIR, "Weasel-Setup-v1.3.0-Enhanced.exe")
 if os.path.exists(output_exe):
     print("Generated Setup Installer:", output_exe)
     print("Installer Size:", os.path.getsize(output_exe), "bytes")

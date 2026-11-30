@@ -168,10 +168,24 @@ pin_cand_filter:
   - hm	后面   # 置顶一个来覆盖 custom_phrase.txt 噷(hm)
 
 
+# 万象八股文语法模型（N-gram 整句上下文优选）
+grammar:
+  language: wanxiang-lts-zh-hans
+  collocation_max_length: 6
+  collocation_min_length: 2
+  collocation_penalty: -12
+  non_collocation_penalty: -12
+  weak_collocation_penalty: -24
+  rear_penalty: -18
+
+
 # 主翻译器，拼音
 translator:
   dictionary: rime_ice         # 挂载词库 rime_ice.dict.yaml
   enable_word_completion: true # 大于 4 音节的词条自动补全，librime > 1.11.2
+  contextual_suggestions: true # 启用基于语法模型的上下文智能联想与整句优选
+  max_homophones: 7
+  max_homographs: 7
   # max_sentences: 1           # 造句数量，偏好长句输入可设置大于 1，librime ≥ 1.17.0
   spelling_hints: 8            # corrector.lua ：为了让错音错字提示的 Lua 同时适配全拼双拼，将拼音显示在 comment 中
   always_show_comments: true   # corrector.lua ：Rime 默认在 preedit 等于 comment 时取消显示 comment，这里强制一直显示，供 corrector.lua 做判断用。

@@ -5,6 +5,10 @@ build/
 *.table.bin
 *.prism.bin
 
+# 大体积语法模型文件（超过 GitHub 单文件 100MB 限制，部署或安装时自动获取）
+*.gram
+*.dlm
+
 # 用户个人词典动态数据库（避免同步个人历史隐私）
 *.userdb/
 *.userdb.txt

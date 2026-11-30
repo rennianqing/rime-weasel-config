@@ -6,8 +6,9 @@
 
 ## 🌟 核心特性
 
-1. **专注中文全拼输入**：
-   * 采用精校现代汉语词库（`8105` 常用字表、`base` 基础词库、`ext` 扩展词库、`tencent` 词向量）；
+1. **万象现代纯拼音词库 + 万象语法模型（整句优选）**：
+   * 采用最新清洗的 **万象无声调纯拼音词库**（`zi.lite`、`jichu.lite`、`duoyin.lite`、`diming.lite`、`mingren.lite`、`yiren.lite`、`cuoyin.lite`），剔除老旧冗余词条，现代科技/职场/网络新词覆盖度极高；
+   * 原生挂载 **万象八股文 N-gram 语法模型**（`wanxiang-lts-zh-hans.gram`）并启用 `contextual_suggestions` 上下文整句优选，长句连打与同音词辨析媲美主流商业输入法；
    * 剔除所有冗余的双拼方案字典、九宫格模块及未启用的 Unihan 生僻大字表，轻量纯粹。
 
 2. **免切换中英混输与单词联想**：
@@ -49,8 +50,9 @@
 ```text
 user/
 ├── opencc/                # 特殊符号转换词库（symbols.json, symbols.txt）
-├── cn_dicts/              # 中文词库（8105, base, ext, tencent, others）
+├── cn_dicts_wanxiang/     # 万象无声调现代纯拼音词库（zi/jichu/duoyin/diming/mingren/yiren/cuoyin）
 ├── en_dicts/              # 英汉混输词库（cn_en, en, en_ext）
+├── wanxiang-lts-zh-hans.gram # 万象八股文语法模型（大文件不入 Git，一键安装包已内置）
 ├── lua/                   # Lua 扩展脚本
 │   ├── ascii_debounce.lua # 中英文切换引擎内生防回弹消抖处理器（兼容 Axure 等 32 位 IMM32 应用）
 │   ├── pin_candidate.lua  # Ctrl+↑ 置顶与 Ctrl+↓ 取消置顶处理器
@@ -76,14 +78,14 @@ user/
 
 ## 🚀 安装与部署
 
-### 方式一：一键独立完整安装包（⭐️⭐️⭐️⭐️⭐️ 最推荐，零依赖秒开）
-直接下载内置完整引擎、华为鸿蒙黑体与预编译词库的独立安装程序：
-* **下载地址**：[Weasel-Setup-v1.2.1-Enhanced.exe](https://github.com/rennianqing/rime-weasel-config/releases/download/v1.2.1/Weasel-Setup-v1.2.1-Enhanced.exe)
+### 方式一：一键独立完整安装包（⭐️⭐️⭐️⭐️⭐️ 最推荐，含语法模型零依赖秒开）
+直接下载内置完整引擎、华为鸿蒙黑体、预编译万象词库与 372 MB 万象语法模型的独立安装程序：
+* **下载地址**：[Weasel-Setup-v1.3.0-Enhanced.exe (363.6 MB)](https://github.com/rennianqing/rime-weasel-config/releases/download/v1.3.0/Weasel-Setup-v1.3.0-Enhanced.exe)
 * **安装特性**：
   1. **零第三方依赖**：自动释放并向 Windows 系统注册华为鸿蒙黑体（`HarmonyOS Sans SC`），无需手动下载安装字体；
   2. **自由选择目录**：默认安装路径为 `D:\Program Files\Rime`，安装时支持在向导界面自由自定义安装盘符与路径；
-  3. **跳过首次编译秒开**：随包已封装预编译完成的高性能二进制词库（`build/`），安装完成后自动注册输入法并启动服务，**彻底告别首次部署漫长的 15 秒卡顿**，装完立刻直接打字；
-  4. **全套配置预设完毕**：默认即为横排 9 候选词、深色微边框、中英混输、`Ctrl+↑`（置顶）与 `Ctrl+↓`（取消置顶）。
+  3. **内置语法模型 + 跳过首次编译秒开**：随包已封装预编译完成的高性能二进制词库（`build/`）与 `wanxiang-lts-zh-hans.gram` 语法模型，安装完成后自动注册输入法并启动服务，装完立刻直接打字；
+  4. **全套配置预设完毕**：默认即为横排 9 候选词、深色微边框、中英混输、`Ctrl+空格` 防回弹切换、`Ctrl+↑`（置顶）与 `Ctrl+↓`（取消置顶）。
 
 ---
 

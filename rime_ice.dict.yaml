@@ -3,14 +3,16 @@
 
 ---
 name: rime_ice
-version: "2026-01-26"
+version: "2026-11-26-wanxiang"
+sort: by_weight
 import_tables:
-  - cn_dicts/8105     # 字表
-  # - cn_dicts/41448  # 大字表（按需启用）（启用时和 8105 同时启用并放在 8105 下面）
-  - cn_dicts/base     # 基础词库
-  - cn_dicts/ext      # 扩展词库
-  - cn_dicts/tencent  # 腾讯词向量（大词库，部署时间较长）
-  - cn_dicts/others   # 一些杂项
+  - cn_dicts_wanxiang/zi.lite       # 万象无声调单字表
+  - cn_dicts_wanxiang/jichu.lite    # 万象现代语料基础词库
+  - cn_dicts_wanxiang/duoyin.lite   # 万象多音与兼容词库
+  - cn_dicts_wanxiang/diming.lite   # 万象地名词库
+  - cn_dicts_wanxiang/mingren.lite  # 万象名人词库
+  - cn_dicts_wanxiang/yiren.lite    # 万象艺人词库
+  - cn_dicts_wanxiang/cuoyin.lite   # 万象错音错字兼容词库
 
   # 建议把扩展词库放到下面，有重复词条时，最上面的权重生效
   # - mydict1           # 挂载配置目录下的 mydict1.dict.yaml 词库文件
