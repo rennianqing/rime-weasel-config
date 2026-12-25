@@ -198,6 +198,7 @@ sort: by_weight
 赤松	chi song	91
 蚩尤	chi you	119
 种谔	chong e	11
+重耳	chong er	353
 崇祯	chong zhen	907
 楚王	chu wang	178
 川普	chuan pu	4883
@@ -252,6 +253,7 @@ sort: by_weight
 戴琳	dai lin	729
 黛米	dai mi	85
 戴旭	dai xu	529
+戴颙	dai yong	9
 戴震	dai zhen	639
 戴宗	dai zong	1192
 但丁	dan ding	1290
@@ -929,6 +931,7 @@ sort: by_weight
 李昂	li ang	361
 李敖	li ao	467
 李白	li bai	5570
+李昪	li bian	34
 李闯	li chuang	1031
 厉兑	li dui	290
 厉鹗	li e	19
@@ -2088,6 +2091,7 @@ sort: by_weight
 薛逢	xue feng	81
 薛刚	xue gang	16
 薛稷	xue ji	25
+薛健	xue jian	34
 薛举	xue ju	579
 薛据	xue ju	64
 雪莱	xue lai	549
@@ -2304,6 +2308,7 @@ sort: by_weight
 雨果	yu guo	2672
 俞浩	yu hao	115
 喻红	yu hong	5
+余华	yu hua	4416
 余怀	yu huai	260
 于吉	yu ji	518
 余靖	yu jing	109
@@ -2501,7 +2506,6 @@ sort: by_weight
 治平	zhi ping	301
 仲达	zhong da	170
 中丁	zhong ding	673
-重耳	zhong er	353
 钟华	zhong hua	134
 仲景	zhong jing	190
 仲康	zhong kang	44
@@ -2545,6 +2549,7 @@ sort: by_weight
 周伟	zhou wei	225
 周霞	zhou xia	184
 周旭	zhou xu	528
+周晔	zhou ye	34
 周宇	zhou yu	276
 朱褒	zhu bao	380
 朱标	zhu biao	346
@@ -3424,7 +3429,6 @@ sort: by_weight
 陈庆炎	chen qing yan	621
 陈庆之	chen qing zhi	392
 沉佺期	chen quan qi	50
-陈省身	chen sheng shen	720
 陈世美	chen shi mei	116
 陈时中	chen shi zhong	524
 陈叔宝	chen shu bao	119
@@ -3441,6 +3445,7 @@ sort: by_weight
 陈小千	chen xiao qian	2631
 陈晓卿	chen xiao qing	392
 陈孝正	chen xiao zheng	1470
+陈省身	chen xing shen	720
 陈幸同	chen xing tong	10
 陈戌源	chen xu yuan	860
 陈宣帝	chen xuan di	28
@@ -3468,6 +3473,7 @@ sort: by_weight
 陈仲子	chen zhong zi	52
 陈子昂	chen zi ang	349
 成步堂	cheng bu tang	742
+程大位	cheng da wei	5
 成得臣	cheng de chen	369
 程端礼	cheng duan li	207
 成仿吾	cheng fang wu	63
@@ -3899,6 +3905,7 @@ sort: by_weight
 狄奥多	di ao duo	182
 迪奥普	di ao pu	22
 迪巴拉	di ba la	796
+狄百瑞	di bai rui	77
 狄葆贤	di bao xian	238
 蒂贝茨	di bei ci	410
 迪波洛	di bo luo	450
@@ -4743,14 +4750,6 @@ sort: by_weight
 傅宗龙	fu zong long	608
 傅作义	fu zuo yi	659
 噶尔丹	ga er dan	251
-伽伐尼	ga fa ni	464
-伽吉鲁	ga ji lu	144
-伽里略	ga li lve	374
-伽俐略	ga li lve	312
-伽罗华	ga luo hua	441
-伽罗瓦	ga luo wa	716
-伽莫夫	ga mo fu	549
-伽桑狄	ga sang di	400
 盖茨比	gai ci bi	1482
 盖达尔	gai da er	28
 盖尔曼	gai er man	166
@@ -6534,6 +6533,7 @@ sort: by_weight
 纪伯伦	ji bo lun	236
 吉布斯	ji bu si	188
 冀朝鼎	ji chao ding	28
+姬重耳	ji chong er	279
 及川彻	ji chuan che	57
 季德胜	ji de sheng	3
 纪登奎	ji deng kui	626
@@ -6590,7 +6590,6 @@ sort: by_weight
 纪云禾	ji yun he	72
 季振宜	ji zhen yi	3
 季芝昌	ji zhi chang	4
-姬重耳	ji zhong er	279
 吉中孚	ji zhong fu	189
 嵇中散	ji zhong san	414
 蓟子训	ji zi xun	284
@@ -6618,6 +6617,7 @@ sort: by_weight
 加尔文	jia er wen	320
 贾法尔	jia fa er	567
 贾法里	jia fa li	35
+伽伐尼	jia fa ni	464
 甲斐姬	jia fei ji	378
 加富尔	jia fu er	22
 贾福海	jia fu hai	99
@@ -6631,6 +6631,7 @@ sort: by_weight
 贾黄中	jia huang zhong	230
 贾继春	jia ji chun	207
 贾基夫	jia ji fu	248
+伽吉鲁	jia ji lu	144
 加加林	jia jia lin	565
 贾景德	jia jing de	38
 嘉靖帝	jia jing di	688
@@ -6660,13 +6661,16 @@ sort: by_weight
 加林查	jia lin cha	223
 嘉隆帝	jia long di	531
 贾罗德	jia luo de	224
+伽罗华	jia luo hua	441
 迦罗娜	jia luo na	443
+伽罗瓦	jia luo wa	716
 贾马尔	jia ma er	693
 迦玛列	jia ma lie	288
 贾迈勒	jia mai le	333
 贾梅士	jia mei shi	278
 贾米拉	jia mi la	549
 贾米森	jia mi sen	91
+伽莫夫	jia mo fu	549
 加莫婷	jia mo ting	10
 贾木许	jia mu xu	482
 加纳乔	jia na qiao	94
@@ -6684,6 +6688,7 @@ sort: by_weight
 贾荣志	jia rong zhi	194
 贾瑞德	jia rui de	387
 贾瑞特	jia rui te	224
+伽桑狄	jia sang di	400
 贾少卿	jia shao qing	45
 迦叶佛	jia she fo	446
 贾士凯	jia shi kai	3
@@ -9288,6 +9293,7 @@ sort: by_weight
 内瓦尔	nei wa er	558
 能斯特	neng si te	526
 能天使	neng tian shi	567
+倪葆春	ni bao chun	171
 尼尔森	ni er sen	983
 倪非凡	ni fei fan	66
 倪福德	ni fu de	293
@@ -10397,7 +10403,7 @@ sort: by_weight
 僧贯休	seng guan xiu	212
 僧皎然	seng jiao ran	279
 僧齐己	seng qi ji	162
-僧一行	seng yi hang	518
+僧一行	seng yi xing	518
 沙博理	sha bo li	9
 沙钵略	sha bo lve	531
 沙达特	sha da te	423
@@ -13316,6 +13322,7 @@ sort: by_weight
 邢元敏	xing yuan min	310
 邢云路	xing yun lu	129
 邢肇棠	xing zhao tang	351
+行者孙	xing zhe sun	12
 邢质斌	xing zhi bin	6
 熊彼特	xiong bi te	433
 熊秉坤	xiong bing kun	9
@@ -14251,13 +14258,13 @@ sort: by_weight
 应昌期	ying chang qi	490
 应昌佑	ying chang you	387
 英迪拉	ying di la	38
-英伽登	ying ga deng	270
 英格玛	ying ge ma	345
 英格瓦	ying ge wa	454
 颖贵妃	ying gui fei	234
 应桂馨	ying gui xin	9
 瀛国公	ying guo gong	312
 嬴胡亥	ying hu hai	180
+英伽登	ying jia deng	270
 应健中	ying jian zhong	261
 颍考叔	ying kao shu	293
 樱空释	ying kong shi	774
@@ -15637,6 +15644,7 @@ sort: by_weight
 颛顼帝	zhuan xu di	549
 庄辰超	zhuang chen chao	16
 庄承篯	zhuang cheng jian	194
+庄重文	zhuang chong wen	414
 庄大田	zhuang da tian	418
 庄逢甘	zhuang feng gan	333
 庄国荣	zhuang guo rong	387
@@ -15666,7 +15674,6 @@ sort: by_weight
 庄蕴宽	zhuang yun kuan	346
 庄之蝶	zhuang zhi die	3
 庄智渊	zhuang zhi yuan	9
-庄重文	zhuang zhong wen	414
 庄祖宜	zhuang zu yi	28
 卓秉恬	zhuo bing tian	288
 卓伯源	zhuo bo yuan	418
@@ -15791,7 +15798,6 @@ sort: by_weight
 阿尔特塔	a er te ta	659
 阿尔维斯	a er wei si	728
 阿佛罗狄	a fo luo di	328
-阿伽门农	a ga men nong	639
 阿盖公主	a gai gong zhu	238
 阿格里巴	a ge li ba	297
 阿格里帕	a ge li pa	549
@@ -15802,6 +15808,7 @@ sort: by_weight
 阿基里斯	a ji li si	333
 阿吉里斯	a ji li si	300
 阿基米德	a ji mi de	656
+阿伽门农	a jia men nong	639
 阿加门农	a jia men nong	144
 阿佳组合	a jia zu he	468
 阿金费夫	a jin fei fu	4
@@ -16050,7 +16057,6 @@ sort: by_weight
 八宝备仁	ba bao bei ren	13
 巴比布朗	ba bi bu lang	320
 巴宾斯基	ba bin si ji	306
-八重神子	ba chong shen zi	19
 八大山人	ba da shan ren	283
 巴蒂斯特	ba di si te	44
 巴蒂斯通	ba di si tong	230
@@ -16106,6 +16112,7 @@ sort: by_weight
 八月长安	ba yue chang an	210
 巴泽利茨	ba ze li ci	180
 八指头陀	ba zhi tou tuo	292
+八重神子	ba zhong shen zi	19
 百百麻子	bai bai ma zi	266
 白坂美杏	bai ban mei xing	45
 白邦瑞道	bai bang rui dao	76
@@ -17151,7 +17158,7 @@ sort: by_weight
 渡边直子	du bian zhi zi	234
 渡边宙明	du bian zhou ming	441
 度厄真人	du e zhen ren	69
-独孤伽罗	du gu ga luo	99
+独孤伽罗	du gu jia luo	99
 独孤九剑	du gu jiu jian	898
 独孤宁珂	du gu ning ke	279
 独孤求败	du gu qiu bai	1033
@@ -17370,7 +17377,6 @@ sort: by_weight
 拂樱斋主	fu ying zhai zhu	117
 福泽克雄	fu ze ke xiong	13
 福泽谕吉	fu ze yu ji	226
-伽达默尔	ga da mo er	441
 噶玛拔希	ga ma ba xi	194
 盖德穆勒	gai de mu le	449
 盖尔范德	gai er fan de	360
@@ -17532,9 +17538,9 @@ sort: by_weight
 宫下荣治	gong xia rong zhi	324
 宫泽喜一	gong ze xi yi	495
 宫泽贤治	gong ze xian zhi	392
+公子重耳	gong zi chong er	500
 公子扶苏	gong zi fu su	549
 公子小白	gong zi xiao bai	104
-公子重耳	gong zi zhong er	500
 钩弋夫人	gou yi fu ren	179
 古比雪夫	gu bi xue fu	35
 古代关羽	gu dai guan yu	50
@@ -17872,7 +17878,7 @@ sort: by_weight
 虎力大仙	hu li da xian	346
 狐狸尼克	hu li ni ke	554
 护良亲王	hu liang qin wang	369
-斛律恒伽	hu lv heng ga	162
+斛律恒伽	hu lv heng jia	162
 斛律明月	hu lv ming yue	144
 斛律羌举	hu lv qiang ju	270
 斛律孝卿	hu lv xiao qing	171
@@ -18057,6 +18063,7 @@ sort: by_weight
 加布里叶	jia bu li ye	38
 嘉诚公主	jia cheng gong zhu	288
 嘉村健士	jia cun jian shi	454
+伽达默尔	jia da mo er	441
 加达默尔	jia da mo er	252
 加尔蒂埃	jia er di ai	153
 加尔多斯	jia er duo si	324
@@ -18186,7 +18193,7 @@ sort: by_weight
 今川义元	jin chuan yi yuan	78
 今川义忠	jin chuan yi zhong	238
 今川贞世	jin chuan zhen shi	252
-晋侯重耳	jin hou zhong er	76
+晋侯重耳	jin hou chong er	76
 金花婆婆	jin hua po po	88
 金花张帅	jin hua zhang shuai	248
 金甲战士	jin jia zhan shi	310
@@ -18379,6 +18386,7 @@ sort: by_weight
 开漳圣王	kai zhang sheng wang	19
 坎比亚索	kan bi ya suo	116
 坎帕内拉	kan pa nei la	234
+看杀卫玠	kan sha wei jie	6
 坎特雷尔	kan te lei er	266
 坎特威尔	kan te wei er	320
 康定斯基	kang ding si ji	663
@@ -19604,7 +19612,7 @@ sort: by_weight
 皮尔格林	pi er ge lin	207
 皮尔金顿	pi er jin dun	428
 皮尔卡丹	pi er ka dan	616
-毗伽可汗	pi ga ke han	500
+毗伽可汗	pi jia ke han	500
 皮卡尔德	pi ka er de	230
 毗卢舍那	pi lu she na	194
 毗卢遮那	pi lu zhe na	554
@@ -20549,7 +20557,6 @@ sort: by_weight
 索南嘉措	suo nan jia cuo	428
 索斯盖特	suo si gai te	110
 索特萨斯	suo te sa si	288
-所以商鞅	suo yi shang yang	189
 挞拔玉儿	ta ba yu er	153
 塔尔博特	ta er bo te	9
 塔尔蒂尼	ta er di ni	256
@@ -21073,7 +21080,7 @@ sort: by_weight
 武陵仙君	wu ling xian jun	117
 五柳先生	wu liu xian sheng	38
 兀鲁斯汗	wu lu si han	207
-雾满拦江	wu man lan jiang	544
+雾满拦江	wu man lan jiang	44
 乌曼斯基	wu man si ji	207
 乌姆蒂蒂	wu mu di di	160
 乌姆里奇	wu mu li qi	35
@@ -21815,7 +21822,6 @@ sort: by_weight
 义丰公主	yi feng gong zhu	171
 乙弗皇后	yi fu huang hou	306
 衣更真绪	yi geng zhen xu	130
-一行禅师	yi hang chan shi	580
 亦黑迷失	yi hei mi shi	243
 怡红公子	yi hong gong zi	351
 乙姬王妃	yi ji wang fei	360
@@ -21870,6 +21876,7 @@ sort: by_weight
 以习近平	yi xi jin ping	954
 怡贤亲王	yi xian qin wang	378
 义湘大师	yi xiang da shi	130
+一行禅师	yi xing chan shi	580
 义兴公主	yi xing gong zhu	194
 一休禅师	yi xiu chan shi	189
 一休大师	yi xiu da shi	194
@@ -21975,9 +21982,9 @@ sort: by_weight
 尉迟敬德	yu chi jing de	374
 尉迟乙僧	yu chi yi seng	162
 玉鼎真人	yu ding zhen ren	56
-御伽龙儿	yu ga long er	162
 雨宫优子	yu gong you zi	266
 玉皇大帝	yu huang da di	725
+御伽龙儿	yu jia long er	162
 宇津井健	yu jin jing jian	3
 玉琳国师	yu lin guo shi	202
 玉面飞狐	yu mian fei hu	243
@@ -22284,6 +22291,11 @@ sort: by_weight
 威廉高德曼	wei lian gao de man	64
 西园寺公望	xi yuan si gong wang	14
 小泉纯一郎	xiao quan chun yi lang	14
+宇田钢之介	yu tian gang zhi jie	10
+羽田雄一郎	yu tian xiong yi lang	10
+宇喜多能家	yu xi duo neng jia	10
+宇喜多秀家	yu xi duo xiu jia	10
+宇喜多直家	yu xi duo zhi jia	10
 中曾根康弘	zhong zeng gen kang hong	14
 斯特里克兰德	si te li ke lan de	10
 香宗我部亲泰	xiang zong wo bu qin tai	10

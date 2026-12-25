@@ -22,6 +22,12 @@ sort: by_weight
 伤着了	shang zhe le	130
 可能得	ke neng dei	67
 不落下	bu la xia	100
+发券	fa xuan	6
+炸出	zha chu	20
+全倒	quan dao	10
+伽罗	qie luo	41
+怎的	zen di	16
+别传	bie chuan	55
 横行	heng hang	554
 转转	zhuan zhuan	100
 深得	shen de	3426
@@ -29,6 +35,7 @@ sort: by_weight
 在调	zai diao	203
 两相	liang xiang	543
 卡紧	ka jin	35
+小曲	xiao qu	37
 转一转	zhuan yi zhuan	39
 倒数	dao shu	1010
 省得	xing de	100
@@ -148,6 +155,9 @@ sort: by_weight
 一本	yi ben	5395
 一线	yi xian	183
 一级	yi ji	6576
+大觉	da jue	20
+都试	du shi	16
+长于	chang yu	600
 一级伤残	yi ji shang can	516
 普通话一级	pu tong hua yi ji	1
 一级字表	yi ji zi biao	32
@@ -205,7 +215,7 @@ sort: by_weight
 炸出来了	zha chu lai le	583
 香炸	xiang zha	776
 还上	huan shang	3527
-重重	zhong zhong	3624
+重重	zhong zhong	160
 还得了	huan de liao	556
 尽量	jin liang	355
 背上	bei shang	5496
@@ -249,29 +259,132 @@ sort: by_weight
 他卡在	ta ka zai	344
 我卡在	wo ka zai	444
 还不还	huan bu huan	331
-忒过瘾	tei guo yin	80
-忒好吃	tei hao chi	140
-忒好看	tei hao kan	60
-忒好了	tei hao le	130
-忒看的	tei kan de	90
-忒可爱	tei ke ai	110
-忒快了	tei kuai le	150
-忒冷了	tei leng le	90
-忒麻烦	tei ma fan	100
-忒慢了	tei man le	80
-忒美了	tei mei le	90
-忒难看	tei nan kan	90
-忒牛逼	tei niu bi	90
-忒便宜	tei pian yi	70
-忒强了	tei qiang le	90
-忒少了	tei shao le	180
-忒甜了	tei tian le	40
+也忒	ye tui	50
+忒厚	tui hou	3
+忒多	tui duo	47
+忒大	tui da	44
+忒好	tui hao	25
+忒小	tui xiao	6
+忒少	tui shao	9
+忒快	tui kuai	13
+忒慢	tui man	13
+忒热	tui re	3
+忒贵	tui gui	28
+忒长	tui chang	6
+忒高	tui gao	13
+也忒多	ye tui duo	50
+也忒好	ye tui hao	50
+也忒贵	ye tui gui	50
+人忒多	ren tui duo	50
+你也忒	ni ye tui	50
+忒便宜	tui pian yi	374
+忒冷了	tui leng le	284
+忒可爱	tui ke ai	369
+忒吓人	tui xia ren	338
+忒喜欢	tui xi huan	356
 忒喜欢	tei xi huan	110
-忒吓人	tei xia ren	100
-忒小了	tei xiao le	150
-忒有才	tei you cai	100
-忒早了	tei zao le	70
+忒多了	tui duo le	25
+忒大了	tui da le	50
+忒好了	tui hao le	391
+忒好吃	tui hao chi	436
+忒好看	tui hao kan	239
+忒小了	tui xiao le	6
+忒少了	tui shao le	429
+忒差了	tui cha le	50
+忒强了	tui qiang le	6
+忒快了	tui kuai le	500
+忒恶心	tui e xin	50
+忒慢了	tui man le	472
+忒早了	tui zao le	288
+忒有才	tui you cai	306
+忒牛逼	tui niu bi	261
+忒甜了	tui tian le	396
+忒看的	tui kan de	90
+忒美了	tui mei le	266
+忒贵了	tui gui le	31
+忒过瘾	tui guo yin	266
+忒长了	tui chang le	60
+忒长了	tui zhang le	297
 忒长了	tei zhang le	60
+忒难看	tui nan kan	297
+忒高了	tui gao le	9
+忒麻烦	tui ma fan	346
+忒麻烦	tei ma fan	100
+这也忒	zhe ye tui	300
+这也忒	zhei ye tei	300
+你忒厉害	ni tui li hai	4
+你忒可爱	ni tui ke ai	50
+你忒有才	ni tui you cai	50
+忒不听话	tui bu ting hua	5
+忒不喜欢	tui bu xi huan	1
+忒不喜欢	tei bu xi huan	1
+忒不好看	tui bu hao kan	3
+忒不好走	tui bu hao zou	60
+忒不容易	tui bu rong yi	11
+忒不方便	tui bu fang bian	11
+忒不是人	tui bu shi ren	32
+忒不给力	tui bu gei li	11
+忒不要脸	tui bu yao lian	14
+忒不讲究	tui bu jiang jiu	13
+忒不靠谱	tui bu kao pu	24
+忒丑了吧	tui chou le ba	142
+忒他妈的	tui ta ma de	99
+忒会说话	tui hui shuo hua	50
+忒便宜了	tui pian yi le	328
+忒冷了吧	tui leng le ba	50
+忒厉害了	tui li hai le	297
+忒厚了吧	tui hou le ba	115
+忒坏了吧	tui huai le ba	43
+忒多了吧	tui duo le ba	295
+忒大了吧	tui da le ba	23
+忒好了吧	tui hao le ba	234
+忒宽了吧	tui kuan le ba	45
+忒对不起	tui dui bu qi	128
+忒小了吧	tui xiao le ba	284
+忒少了吧	tui shao le ba	252
+忒弱了吧	tui ruo le ba	45
+忒强了吧	tui qiang le ba	4
+忒懒了吧	tui lan le ba	45
+忒折腾人	tui zhe teng ren	50
+忒新了吧	tui xin le ba	45
+忒旧了吧	tui jiu le ba	45
+忒有意思	tui you yi si	171
+忒没出息	tui mei chu xi	1
+忒没出息	tei mei chu xi	1
+忒没意思	tui mei yi si	11
+忒浅了吧	tui qian le ba	50
+忒浪漫了	tui lang man le	130
+忒深了吧	tui shen le ba	4
+忒甜了吧	tui tian le ba	50
+忒白了吧	tui bai le ba	45
+忒短了吧	tui duan le ba	115
+忒矮了吧	tui ai le ba	43
+忒硬了吧	tui ying le ba	2
+忒窄了吧	tui zhai le ba	4
+忒红了吧	tui hong le ba	4
+忒绿了吧	tui lv le ba	45
+忒美了吧	tui mei le ba	50
+忒能折腾	tui neng zhe teng	50
+忒脏了吧	tui zang le ba	60
+忒苦了吧	tui ku le ba	45
+忒蓝了吧	tui lan le ba	38
+忒薄了吧	tui bao le ba	99
+忒贱了吧	tui jian le ba	4
+忒贵了吧	tui gui le ba	250
+忒软了吧	tui ruan le ba	4
+忒轻了吧	tui qing le ba	45
+忒近了吧	tui jin le ba	50
+忒远了吧	tui yuan le ba	130
+忒重了吧	tui zhong le ba	4
+忒长了吧	tui chang le ba	60
+忒长了吧	tei zhang le ba	60
+忒高了吧	tui gao le ba	1
+忒黄了吧	tui huang le ba	60
+忒黑了吧	tui hei le ba	60
+忒黑了点	tui hei le dian	7
+我忒喜欢	wo tui xi huan	99
+我忒无聊	wo tui wu liao	4
+陷得忒深	xian de tui shen	45
 没落到	mei luo dao	220
 没落地	mo luo de	310
 血债血还	xue zhai xie huan	71
@@ -281,69 +394,6 @@ sort: by_weight
 卡在哪里	qia zai na li	32
 就卡在那里了	jiu qia zai na li le	1
 碍着您了	ai zhao nin le	4
-忒矮了吧	tei ai le ba	43
-忒白了吧	tei bai le ba	60
-忒薄了吧	tei bao le ba	60
-忒不方便	tei bu fang bian	11
-忒不给力	tei bu gei li	11
-忒不好看	tei bu hao kan	3
-忒不好走	tei bu hao zou	60
-忒不讲究	tei bu jiang jiu	13
-忒不靠谱	tei bu kao pu	24
-忒不容易	tei bu rong yi	11
-忒不是人	tei bu shi ren	32
-忒不听话	tei bu ting hua	5
-忒不喜欢	tei bu xi huan	1
-忒不要脸	tei bu yao lian	14
-忒丑了吧	tei chou le ba	142
-忒长了吧	tei chang le ba	60
-忒大了吧	tei da le ba	23
-忒短了吧	tei duan le ba	115
-忒对不起	tei dui bu qi	128
-忒多了吧	tei duo le ba	295
-忒高了吧	tei gao le ba	1
-忒贵了吧	tei gui le ba	250
-忒好了吧	tei hao le ba	60
-忒黑了吧	tei hei le ba	60
-忒黑了点	tei hei le dian	7
-忒红了吧	tei hong le ba	60
-忒厚了吧	tei hou le ba	115
-忒坏了吧	tei huai le ba	43
-忒黄了吧	tei huang le ba	60
-忒贱了吧	tei jian le ba	60
-忒近了吧	tei jin le ba	41
-忒旧了吧	tei jiu le ba	60
-忒苦了吧	tei ku le ba	60
-忒宽了吧	tei kuan le ba	60
-忒懒了吧	tei lan le ba	60
-忒蓝了吧	tei lan le ba	60
-忒浪漫了	tei lang man le	10
-忒冷了吧	tei leng le ba	60
-忒厉害了	tei li hai le	18
-忒绿了吧	tei lv le ba	60
-忒没出息	tei mei chu xi	1
-忒美了吧	tei mei le ba	60
-忒没意思	tei mei yi si	11
-忒木勒哥	tei mu le ge	6
-忒便宜了	tei pian yi le	64
-忒浅了吧	tei qian le ba	60
-忒强了吧	tei qiang le ba	60
-忒轻了吧	tei qing le ba	60
-忒软了吧	tei ruan le ba	60
-忒弱了吧	tei ruo le ba	60
-忒少了吧	tei shao le ba	60
-忒深了吧	tei shen le ba	60
-忒他妈的	tei ta ma de	5
-忒甜了吧	tei tian le ba	60
-忒小了吧	tei xiao le ba	60
-忒新了吧	tei xin le ba	60
-忒硬了吧	tei ying le ba	2
-忒有意思	tei you yi si	12
-忒远了吧	tei yuan le ba	60
-忒脏了吧	tei zang le ba	60
-忒窄了吧	tei zhai le ba	60
-忒长了吧	tei zhang le ba	60
-忒重了吧	tei zhong le ba	60
 没收	mei shou	236
 暴晒	pu shai	234
 大王	dai wang	226
@@ -2323,7 +2373,6 @@ sort: by_weight
 这也是	zhei ye shi	800
 这也算	zhei ye suan	530
 这也太	zhei ye tai	510
-这也忒	zhei ye te	300
 这也行	zhei ye xing	360
 这也许	zhei ye xu	540
 这也要	zhei ye yao	390
@@ -4406,348 +4455,3 @@ sort: by_weight
 装给谁看	zhuang gei shei kan	1
 准不准谁	zhun bu zhun shei	1
 略长一些	lve zhang yi xie	372
-为一名	wei yi ming	1956
-为一名	wei yi ming	1926
-两个八	liang ge ba	736
-两个白	liang ge bai	781
-两个百	liang ge bai	751
-两个貝	liang ge bei	1
-两个比	liang ge bi	948
-两个匕	liang ge bi	918
-两个秉	liang ge bing	574
-两个不	liang ge bu	1420
-两个倉	liang ge cang	1
-两个昌	liang ge chang	29
-两个巢	liang ge chao	1
-两个屮	liang ge che	934
-两个車	liang ge che	904
-两个臣	liang ge chen	1
-两个齒	liang ge chi	1
-两个虫	liang ge chong	1
-两个巛	liang ge chuan	457
-两个串	liang ge chuan	427
-两个朿	liang ge ci	1446
-两个大	liang ge da	1455
-两个歹	liang ge dai	1
-两个呆	liang ge dai	1
-两个東	liang ge dong	686
-两个二	liang ge er	758
-两个而	liang ge er	728
-两个耳	liang ge er	698
-两个凡	liang ge fan	1
-两个飞	liang ge fei	1
-两个風	liang ge feng	740
-两个夫	liang ge fu	1
-两个巿	liang ge fu	1
-两个畐	liang ge fu	1
-两个干	liang ge gan	668
-两个戈	liang ge ge	1
-两个弓	liang ge gong	1
-两个古	liang ge gu	1
-两个瓜	liang ge gua	416
-两个果	liang ge guo	754
-两个𢎘	liang ge han	1
-两个禾	liang ge he	1
-两个户	liang ge hu	1
-两个虎	liang ge hu	1
-两个火	liang ge huo	736
-两个彐	liang ge ji	601
-两个吉	liang ge ji	571
-两个几	liang ge ji	541
-两个旡	liang ge ji	511
-两个見	liang ge jian	164
-两个卪	liang ge jie	898
-两个巾	liang ge jin	781
-两个金	liang ge jin	751
-两个斤	liang ge jin	721
-两个井	liang ge jing	1
-两个竟	liang ge jing	1
-两个竞	liang ge jing	1
-两个九	liang ge jiu	1
-两个句	liang ge ju	498
-两个口	liang ge kou	840
-两个来	liang ge lai	894
-两个來	liang ge lai	864
-两个老	liang ge lao	1168
-两个力	liang ge li	660
-两个立	liang ge li	630
-两个隶	liang ge li	600
-两个龍	liang ge long	1
-两个龙	liang ge long	1
-两个马	liang ge ma	435
-两个馬	liang ge ma	405
-两个毛	liang ge mao	1
-两个米	liang ge mi	560
-两个面	liang ge mian	907
-两个明	liang ge ming	1
-两个牟	liang ge mou	1
-两个母	liang ge mu	1
-两个木	liang ge mu	1
-两个目	liang ge mu	1
-两个男	liang ge nan	1334
-两个𡥦	liang ge ni	691
-两个廿	liang ge nian	1110
-两个卄	liang ge nian	1080
-两个鸟	liang ge niao	1
-两个牛	liang ge niu	650
-两个女	liang ge nv	1542
-两个𠂢	liang ge pai	696
-两个片	liang ge pian	1
-两个启	liang ge qi	502
-两个桼	liang ge qi	472
-两个奇	liang ge qi	442
-两个乞	liang ge qi	412
-两个欠	liang ge qian	606
-两个僉	liang ge qian	576
-两个區	liang ge qu	979
-两个犬	liang ge quan	660
-两个夋	liang ge qun	817
-两个人	liang ge ren	52094
-两个日	liang ge ri	817
-两个入	liang ge ru	1
-两个卅	liang ge sa	1
-两个山	liang ge shan	655
-两个善	liang ge shan	625
-两个舌	liang ge she	1
-两个申	liang ge shen	583
-两个生	liang ge sheng	202
-两个尸	liang ge shi	804
-两个石	liang ge shi	774
-两个示	liang ge shi	744
-两个豕	liang ge shi	714
-两个手	liang ge shou	1074
-两个束	liang ge shu	1200
-两个水	liang ge shui	826
-两个厶	liang ge si	718
-两个田	liang ge tian	840
-两个天	liang ge tian	810
-两个土	liang ge tu	844
-两个罒	liang ge wang	727
-两个王	liang ge wang	697
-两个兀	liang ge wu	812
-两个㐅	liang ge wu	782
-两个夕	liang ge xi	1
-两个习	liang ge xi	1
-两个昔	liang ge xi	1
-两个喜	liang ge xi	1
-两个㔾	liang ge xian	682
-两个先	liang ge xian	652
-两个香	liang ge xiang	466
-两个享	liang ge xiang	436
-两个心	liang ge xin	740
-两个辛	liang ge xin	710
-两个兄	liang ge xiong	1
-两个玄	liang ge xuan	547
-两个牙	liang ge ya	534
-两个言	liang ge yan	812
-两个炎	liang ge yan	782
-两个羊	liang ge yang	758
-两个幺	liang ge yao	1
-两个堯	liang ge yao	1
-两个一	liang ge yi	350
-两个乂	liang ge yi	320
-两个乙	liang ge yi	290
-两个亦	liang ge yi	260
-两个易	liang ge yi	230
-两个㣇	liang ge yi	200
-两个邑	liang ge yi	170
-两个音	liang ge yin	902
-两个尹	liang ge yin	872
-两个永	liang ge yong	1
-两个又	liang ge you	673
-两个魚	liang ge yu	601
-两个余	liang ge yu	571
-两个予	liang ge yu	541
-两个禺	liang ge yu	511
-两个曰	liang ge yue	18817
-两个真	liang ge zhen	808
-两个止	liang ge zhi	709
-两个支	liang ge zhi	679
-两个隻	liang ge zhi	649
-两个至	liang ge zhi	619
-两个隹	liang ge zhui	1
-两个子	liang ge zi	12734
-两个走	liang ge zou	632
-两个足	liang ge zu	920
-两个左	liang ge zuo	1
-买了布	mai le bu	552
-那是蝉	na shi chan	1
-跑了兔	pao le tu	1
-青葡萄	qing pu tao	462
-认真学	ren zhen xue	1684
-如雾里	ru wu li	1
-软舌头	ruan she tou	1
-三个白	san ge bai	592
-三个百	san ge bai	562
-三个宝	san ge bao	718
-三个贝	san ge bei	1
-三个屮	san ge che	704
-三个車	san ge che	674
-三个虫	san ge chong	1
-三个䖝	san ge chong	1
-三个朿	san ge ci	453
-三个大	san ge da	1177
-三个刀	san ge dao	1
-三个動	san ge dong	570
-三个斗	san ge dou	1020
-三个耳	san ge er	556
-三个方	san ge fang	1
-三个飛	san ge fei	1
-三个風	san ge feng	1
-三个盖	san ge gai	1
-三个个	san ge ge	628
-三个弓	san ge gong	376
-三个瓜	san ge gua	1
-三个光	san ge guang	1
-三个果	san ge guo	1
-三个寒	san ge han	1
-三个户	san ge hu	416
-三个火	san ge huo	1
-三个吉	san ge ji	1
-三个甲	san ge jia	624
-三个加	san ge jia	594
-三个介	san ge jie	1
-三个金	san ge jin	646
-三个九	san ge jiu	1
-三个可	san ge ke	912
-三个客	san ge ke	882
-三个空	san ge kong	650
-三个口	san ge kou	664
-三个老	san ge lao	835
-三个了	san ge le	786
-三个雷	san ge lei	0
-三个立	san ge li	0
-三个林	san ge lin	1
-三个龍	san ge long	1
-三个鹿	san ge lu	588
-三个圥	san ge lu	558
-三个马	san ge ma	538
-三个亇	san ge ma	508
-三个毛	san ge mao	1
-三个門	san ge men	673
-三个米	san ge mi	1
-三个面	san ge mian	704
-三个木	san ge mu	1
-三个目	san ge mu	1
-三个男	san ge nan	1051
-三个鳥	san ge niao	1
-三个鸟	san ge niao	1
-三个㖖	san ge nie	1
-三个牛	san ge niu	1
-三个女	san ge nv	1244
-三个丿	san ge pie	1
-三个七	san ge qi	1
-三个企	san ge qi	1
-三个欠	san ge qian	1
-三个千	san ge qian	1
-三个羗	san ge qiang	1
-三个秦	san ge qin	1
-三个去	san ge qu	902
-三个泉	san ge quan	458
-三个犬	san ge quan	428
-三个全	san ge quan	398
-三个𡿨	san ge quan	368
-三个人	san ge ren	13095
-三个日	san ge ri	601
-三个若	san ge ruo	1
-三个山	san ge shan	466
-三个少	san ge shao	1
-三个舌	san ge she	1
-三个舍	san ge she	1
-三个申	san ge shen	1
-三个生	san ge sheng	76
-三个市	san ge shi	568
-三个十	san ge shi	538
-三个士	san ge shi	508
-三个石	san ge shi	478
-三个手	san ge shou	1
-三个束	san ge shu	948
-三个水	san ge shui	1
-三个朔	san ge shuo	1
-三个厶	san ge si	606
-三个太	san ge tai	1
-三个田	san ge tian	290
-三个天	san ge tian	260
-三个𠧪	san ge tiao	1
-三个土	san ge tu	1
-三个兔	san ge tu	1
-三个妥	san ge tuo	1
-三个罒	san ge wang	601
-三个文	san ge wen	1
-三个夏	san ge xia	1
-三个㔾	san ge xian	1
-三个県	san ge xian	1
-三个香	san ge xiang	380
-三个心	san ge xin	799
-三个興	san ge xing	1
-三个言	san ge yan	457
-三个羊	san ge yang	1
-三个頁	san ge ye	1
-三个也	san ge ye	1
-三个宜	san ge yi	48
-三个因	san ge yin	1
-三个用	san ge yong	1
-三个又	san ge you	1
-三个魚	san ge yu	1
-三个玉	san ge yu	1
-三个原	san ge yuan	606
-三个厡	san ge yuan	576
-三个雲	san ge yun	1
-三个爪	san ge zhao	1
-三个止	san ge zhi	664
-三个直	san ge zhi	634
-三个𠙽	san ge zhi	604
-三个𦉼	san ge zhi	574
-四个曰	si ge yue	4614
-四个日	si ge ri	1
-三个𣥚	san ge zhi	544
-三个至	san ge zhi	514
-三个丶	san ge zhu	1105
-三个竹	san ge zhu	1075
-三个隹	san ge zhui	1
-三个子	san ge zi	5659
-三个足	san ge zu	799
-十和四	shi he si	1
-十是十	shi shi shi	569
-史肖石	shi xiao shi	406
-石小四	shi xiao si	1
-手指头	shou zhi tou	2309
-四个匕	si ge bi	1
-四个屮	si ge che	715
-四个車	si ge che	745
-四个春	si ge chun	1
-四个朿	si ge ci	637
-四个風	si ge feng	1
-四个工	si ge gong	1
-四个果	si ge guo	1
-四个火	si ge huo	1
-四个甲	si ge jia	1
-四个金	si ge jin	1
-四个口	si ge kou	583
-四个困	si ge kun	1
-四个老	si ge lao	1
-四个雷	si ge lei	0
-四个林	si ge lin	1
-四个龍	si ge long	1
-四个門	si ge men	588
-四个牛	si ge niu	1
-四个且	si ge qie	1
-四个囚	si ge qiu	610
-四个泉	si ge quan	1082
-四个日	si ge ri	1
-四个石	si ge shi	520
-四个水	si ge shui	1
-四个厶	si ge si	552
-四个天	si ge tian	1
-四个田	si ge tian	1
-四个土	si ge tu	1
-四个先	si ge xian	1
-四个小	si ge xiao	1280
-四个興	si ge xing	1
-四个言	si ge yan	1
-四个乂	si ge yi	73
-四个又	si ge you	628
-四个魚	si ge yu	1
-四个月	si ge yue	4584
-四个雲	si ge yun	1
-四个竹	si ge zhu	894

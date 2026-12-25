@@ -62,7 +62,7 @@ iss_content = r''' ; Inno Setup Script for Rime Weasel Custom Package
 ; Generated for rennianqing/rime-weasel-config
 
 #define MyAppName "小狼毫输入法"
-#define MyAppVersion "1.3.0"
+#define MyAppVersion "1.3.1"
 #define MyAppPublisher "rennianqing"
 #define MyAppURL "https://github.com/rennianqing/rime-weasel-config"
 #define MyAppExeName "WeaselServer.exe"
@@ -79,7 +79,7 @@ DefaultDirName=D:\Program Files\Rime
 DefaultGroupName={#MyAppName}
 AllowNoIcons=yes
 OutputDir=D:\Program Files\Rime\dist
-OutputBaseFilename=Weasel-Setup-v1.3.0-Enhanced
+OutputBaseFilename=Weasel-Setup-v1.3.1-Enhanced
 Compression=lzma2/normal
 SolidCompression=yes
 PrivilegesRequired=admin
@@ -166,7 +166,7 @@ print("Compiling installer with Inno Setup...")
 res = subprocess.run([iscc_exe, "/Qp", iss_path], check=True)
 print("Build finished! Returncode:", res.returncode)
 
-output_exe = os.path.join(DIST_DIR, "Weasel-Setup-v1.3.0-Enhanced.exe")
+output_exe = os.path.join(DIST_DIR, "Weasel-Setup-v1.3.1-Enhanced.exe")
 if os.path.exists(output_exe):
     print("Generated Setup Installer:", output_exe)
     print("Installer Size:", os.path.getsize(output_exe), "bytes")

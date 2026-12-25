@@ -80,7 +80,7 @@ user/
 
 ### 方式一：一键独立完整安装包（⭐️⭐️⭐️⭐️⭐️ 最推荐，含语法模型零依赖秒开）
 直接下载内置完整引擎、华为鸿蒙黑体、预编译万象词库与 372 MB 万象语法模型的独立安装程序：
-* **下载地址**：[Weasel-Setup-v1.3.0-Enhanced.exe (363.6 MB)](https://github.com/rennianqing/rime-weasel-config/releases/download/v1.3.0/Weasel-Setup-v1.3.0-Enhanced.exe)
+* **下载地址**：[Weasel-Setup-v1.3.1-Enhanced.exe](https://github.com/rennianqing/rime-weasel-config/releases/download/v1.3.1/Weasel-Setup-v1.3.1-Enhanced.exe)
 * **安装特性**：
   1. **零第三方依赖**：自动释放并向 Windows 系统注册华为鸿蒙黑体（`HarmonyOS Sans SC`），无需手动下载安装字体；
   2. **自由选择目录**：默认安装路径为 `D:\Program Files\Rime`，安装时支持在向导界面自由自定义安装盘符与路径；

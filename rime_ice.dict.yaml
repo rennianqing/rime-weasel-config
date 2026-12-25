@@ -3,7 +3,7 @@
 
 ---
 name: rime_ice
-version: "2026-11-26-wanxiang"
+version: "2026-12-24-wanxiang"
 sort: by_weight
 import_tables:
   - cn_dicts_wanxiang/zi.lite       # 万象无声调单字表

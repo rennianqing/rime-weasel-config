@@ -2,7 +2,7 @@
 ; Generated for rennianqing/rime-weasel-config
 
 #define MyAppName "小狼毫输入法"
-#define MyAppVersion "1.3.0"
+#define MyAppVersion "1.3.1"
 #define MyAppPublisher "rennianqing"
 #define MyAppURL "https://github.com/rennianqing/rime-weasel-config"
 #define MyAppExeName "WeaselServer.exe"
@@ -19,7 +19,7 @@ DefaultDirName=D:\Program Files\Rime
 DefaultGroupName={#MyAppName}
 AllowNoIcons=yes
 OutputDir=D:\Program Files\Rime\dist
-OutputBaseFilename=Weasel-Setup-v1.3.0-Enhanced
+OutputBaseFilename=Weasel-Setup-v1.3.1-Enhanced
 Compression=lzma2/normal
 SolidCompression=yes
 PrivilegesRequired=admin
